@@ -2,7 +2,7 @@
 <p align="center"><img src="images/main.png" alt="Magic Bundle Resource Pack" width="60%"/></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.1.6-7b3fb5?style=flat-square" alt="version 1.1.6"/>
+  <img src="https://img.shields.io/badge/version-1.2.0-7b3fb5?style=flat-square" alt="version 1.2.0"/>
   <img src="https://img.shields.io/badge/Minecraft-26.2-2b2b2b?style=flat-square" alt="Minecraft 26.2"/>
   <img src="https://img.shields.io/badge/for-MagicGUI_%2B_SpellsPlugin-2b2b2b?style=flat-square" alt="for MagicGUI and SpellsPlugin"/>
 </p>
@@ -39,7 +39,7 @@ The resource pack of the Magic Bundle, a magic server for Paper 26.2: the grimoi
 The server sends it to players on join. In `server.properties`:
 
 ```properties
-resource-pack=https://github.com/Pattonee/magic-bundle-resource-pack/releases/download/Pack/MagicGUI-ResourcePack-1.1.6.zip
+resource-pack=https://github.com/Pattonee/magic-bundle-resource-pack/releases/download/Pack/MagicGUI-ResourcePack-1.2.0.zip
 resource-pack-sha1=<the hash in the release notes>
 ```
 

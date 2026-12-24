@@ -32,7 +32,7 @@ The resource pack of the Magic Bundle, a magic server for Paper 26.2: the grimoi
 - **Spell wheel**: cards for every spell with a smooth cooldown clock drawn by the text shader, key badges, grimoire slot and mana panel (fonts `magicgui:ruota/*`)
 - **Mana bar** in 21 states (font `magicgui:hud`)
 - **311 spell effect models** (`magicgui:fx_*`)
-- **NPCs**: the seven masters, Brask, Orsolya, Fizz, Mirelle, Nobody, Mog and Wick, with their dialogue portraits (skin, 3D hat, beard, pauldrons and floating hammer, `magichub:*`)
+- **NPCs**: the seven masters, Brask, Orsolya, Fizz, Mirelle, Nobody, Mog and Wick, with their dialogue portraits (skins and 3D pieces, `magichub:*`)
 - **HollowLand barrier**: animated violet glass lozenges with golden runes (`magichub:barriera_*`)
 
 ## 📥 Install
